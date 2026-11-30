@@ -120,6 +120,7 @@ dicots 	 Euphorbia_amygdaloides 	 released
 dicots 	 Euphorbia_helioscopia 	 released
 dicots 	 Euphorbia_lathyris 	 released
 dicots 	 Euphorbia_maculata 	 released
+dicots 	 Euphorbia_paralias 	 released
 dicots 	 Euphorbia_peplus 	 released
 dicots 	 Euphrasia_confusa 	 released
 dicots 	 Euphrasia_nemorosa 	 released
@@ -193,6 +194,7 @@ dicots 	 Juglans_regia 	 released
 dicots 	 Koelreuteria_paniculata 	 released
 dicots 	 Laburnum_anagyroides 	 released
 dicots 	 Lactuca_saligna 	 released
+dicots 	 Lactuca_serriola 	 released
 dicots 	 Lamium_amplexicaule 	 released
 dicots 	 Lamium_maculatum 	 released
 dicots 	 Lamium_purpureum 	 released
@@ -722,6 +724,7 @@ non-vascular-plants 	 Sphagnum_teres 	 released
 non-vascular-plants 	 Splachnum_sphaericum 	 released
 non-vascular-plants 	 Stereodon_callichrous 	 released
 non-vascular-plants 	 Straminergon_stramineum 	 released
+non-vascular-plants 	 Syntrichia_papillosa 	 released
 non-vascular-plants 	 Syntrichia_ruraliformis 	 released
 non-vascular-plants 	 Tetraplodon_mnioides 	 released
 non-vascular-plants 	 Thuidium_delicatulum 	 released
@@ -2028,6 +2031,7 @@ monocots 	 Phalaris_arundinacea 	 draft
 monocots 	 Phleum_pratense 	 draft
 monocots 	 Phragmites_australis 	 draft
 monocots 	 Poa_chaixii 	 draft
+monocots 	 Poa_nemoralis 	 draft
 monocots 	 Polypogon_viridis 	 draft
 monocots 	 Pontederia_cordata 	 draft
 monocots 	 Potamogeton_coloratus 	 draft
