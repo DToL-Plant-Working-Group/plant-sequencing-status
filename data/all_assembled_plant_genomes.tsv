@@ -347,6 +347,7 @@ dicots 	 Salix_euxina 	 released
 dicots 	 Salix_herbacea 	 released
 dicots 	 Salix_lanata 	 released
 dicots 	 Salix_myrsinifolia 	 released
+dicots 	 Salix_myrsinites 	 released
 dicots 	 Salix_pentandra 	 released
 dicots 	 Salix_phylicifolia 	 released
 dicots 	 Salix_purpurea 	 released
@@ -916,6 +917,7 @@ dicots 	 Hibiscus_verdcourtii 	 curated
 dicots 	 Hieracium_snowdoniense 	 curated
 dicots 	 Hippophae_rhamnoides 	 curated
 dicots 	 Hippuris_vulgaris 	 curated
+dicots 	 Homogyne_alpina 	 curated
 dicots 	 Honckenya_peploides 	 curated
 dicots 	 Hottonia_palustris 	 curated
 dicots 	 Humulus_lupulus 	 curated
@@ -1275,6 +1277,7 @@ monocots 	 Potamogeton_lucens 	 curated
 monocots 	 Potamogeton_natans 	 curated
 monocots 	 Potamogeton_nodosus 	 curated
 monocots 	 Potamogeton_perfoliatus 	 curated
+monocots 	 Potamogeton_praelongus 	 curated
 monocots 	 Potamogeton_pusillus 	 curated
 monocots 	 Potamogeton_trichoides 	 curated
 monocots 	 Scheuchzeria_palustris 	 curated
@@ -2082,6 +2085,7 @@ non-vascular-plants 	 Bazzania_pearsonii 	 draft
 non-vascular-plants 	 Bazzania_tricrenata 	 draft
 non-vascular-plants 	 Bazzania_trilobata 	 draft
 non-vascular-plants 	 Blasia_pusilla 	 draft
+non-vascular-plants 	 Blindia_acuta 	 draft
 non-vascular-plants 	 Blindiadelphus_recurvatus 	 draft
 non-vascular-plants 	 Brachydontium_trichodes 	 draft
 non-vascular-plants 	 Brachythecium_rutabulum 	 draft
